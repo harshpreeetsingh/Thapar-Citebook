@@ -1,0 +1,3 @@
+app_name: Citebook
+university: Thapar Institute of Engineering and Technology
+default_corpus: config/corpus.thapar.yaml

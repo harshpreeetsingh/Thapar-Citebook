@@ -1,0 +1,180 @@
+university: Thapar Institute of Engineering and Technology
+short_name: TIET
+homepage: https://www.thapar.edu
+retrieved_on: "2027-01-01"
+notes: >
+  Public documents from thapar.edu and official TIET student-life pages.
+  No student records or personal data are stored. Older versions are kept
+  on purpose so the assistant can flag stale or conflicting clauses.
+
+sources:
+  - id: academic-regulations-2026
+    title: Academic Regulations (updated March 2026)
+    kind: pdf
+    path: academic_regulations_2026.pdf
+    url: https://www.thapar.edu/images/pdf/AcademicRegulations.pdf
+    published: "2026-03-01"
+    status: current
+    topics: [academics, exams, attendance, evaluation, backlog, phd]
+
+  - id: academic-regulations-2022
+    title: Academic Regulations (updated November 2022)
+    kind: pdf
+    path: academic_regulations_2022.pdf
+    url: https://www.thapar.edu/images/pdf/academic_regulations_june2022.pdf
+    published: "2022-11-01"
+    status: superseded
+    topics: [academics, exams, attendance]
+
+  - id: academic-regulations-2019
+    title: Academic Regulations (updated January 2019)
+    kind: pdf
+    path: academic_regulations_2019.pdf
+    url: https://updated.thapar.edu/images/pdf/academic_regulations_january2019.pdf
+    published: "2019-01-01"
+    status: superseded
+    topics: [academics, exams, attendance]
+
+  - id: hostel-timings
+    title: Hostel Timings
+    kind: pdf
+    path: hostel_timings.pdf
+    url: https://www.thapar.edu/upload/files/Hostel%20Timings.pdf
+    published: "2026-01-01"
+    status: current
+    topics: [hostel]
+
+  - id: hostel-facilities
+    title: Hostel and Other Facilities (prospectus extract)
+    kind: pdf
+    path: hostel_facilities.pdf
+    url: https://www.thapar.edu/upload/files/30_HOSTEL_FACILITIES.pdf
+    published: "2024-01-01"
+    status: current
+    topics: [hostel]
+
+  - id: hostel-facilities-2016
+    title: Hostel and Other Facilities (2016 prospectus extract)
+    kind: pdf
+    path: hostel_facilities_2016.pdf
+    url: https://www.thapar.edu/images/admission2016/Hostel%20Facilities.pdf
+    published: "2016-01-01"
+    status: superseded
+    topics: [hostel]
+
+  - id: code-of-conduct
+    title: Code of Conduct Policy
+    kind: pdf
+    path: code_of_conduct.pdf
+    url: https://www.thapar.edu/webroot/upload/files/CODE%20OF%20CONDUCT%20POLICY.pdf
+    published: "2023-01-01"
+    status: current
+    topics: [discipline]
+
+  - id: anti-ragging-policy
+    title: Anti Ragging Policy
+    kind: pdf
+    path: anti_ragging_policy.pdf
+    url: https://www.thapar.edu/webroot/upload/files/Anti-Ragging%20Policy.pdf
+    published: "2023-01-01"
+    status: current
+    topics: [discipline, ragging]
+
+  - id: hostel-retention-even-2026-27
+    title: Hostel Retention and Fee Payment, Even Semester 2026-27
+    kind: pdf
+    path: hostel_retention_even_2026_27.pdf
+    url: https://updated.thapar.edu/upload/files/TIET-Hostel%20Retention%20Notice%20(EVEN%202026-27).pdf
+    published: "2026-11-12"
+    status: current
+    topics: [hostel, fees, refund]
+
+  - id: hostel-refund-2023-24
+    title: Hostel Fee Refund Policy 2023-2024
+    kind: pdf
+    path: hostel_refund_2023_24.pdf
+    url: https://updated.thapar.edu/upload/files/Hostel%20Refund%20Policyupdated.pdf
+    published: "2023-04-01"
+    status: superseded
+    topics: [hostel, refund]
+
+  - id: admissions-refund-2023-24
+    title: Admissions 2023-2024 Refund Policy
+    kind: pdf
+    path: admissions_refund_2023_24.pdf
+    url: https://admission.thapar.edu/downloads/643e357e1ed03661950104_Admissions20232024RefundPolicy.pdf
+    published: "2023-04-18"
+    status: superseded
+    topics: [fees, refund, admissions]
+
+  - id: admissions-refund-2025-26
+    title: Admissions 2025-2026 Refund Policy
+    kind: pdf
+    path: admissions_refund_2025_26.pdf
+    url: https://ik.imagekit.io/itmh/Guest%20Room%20Website/Student%20Circulars/Admissions%202025-2026%20Refund%20Policy.pdf
+    published: "2025-06-27"
+    status: current
+    topics: [fees, refund, admissions]
+
+  - id: hostel-fee-structure-2026-27
+    title: Hostel Fee Structure, Odd Semester 2026-27
+    kind: pdf
+    path: hostel_fee_structure_2026_27.pdf
+    url: https://ik.imagekit.io/itmh/Guest%20Room%20Website/Student%20Circulars/Fee%20Structure%20Odd%20Sem%20July%20to%20Dec%20(2026-27).pdf
+    published: "2026-07-01"
+    status: current
+    topics: [hostel, fees]
+
+  - id: admissions-faq
+    title: Frequently Asked Questions (admissions prospectus extract)
+    kind: pdf
+    path: faq.pdf
+    url: https://www.thapar.edu/upload/files/34_FREQUENTLY_ASKED_QUESTIONS_%28FAQ%29.pdf
+    published: "2018-01-01"
+    status: superseded
+    topics: [admissions, hostel, fees]
+
+  - id: cilp-brief
+    title: Brief Introduction (includes CILP activities)
+    kind: pdf
+    path: cilp_brief.pdf
+    url: https://www.thapar.edu/upload/files/03_BRIEF_INTRODUCTION(1).pdf
+    published: "2017-01-01"
+    status: superseded
+    topics: [placement]
+
+  - id: cilp-introduction-page
+    title: CILP Introduction (official placements page)
+    kind: html
+    path: html/cilp_introduction.html
+    url: https://thapar.edu/academics/centers/introduction5
+    published: "2023-07-15"
+    status: current
+    topics: [placement]
+
+  - id: campusconnect-refund-guide
+    title: Hostel refund policy guide (Campus Connect)
+    kind: html
+    path: html/campusconnect_refund.html
+    url: https://campusconnect.thapar.edu/hostels/hostel/refund
+    published: "2026-11-12"
+    status: current
+    topics: [hostel, refund]
+
+  - id: campusconnect-living-guide
+    title: Living in residence guide (Campus Connect)
+    kind: html
+    path: html/campusconnect_living.html
+    url: https://campusconnect.thapar.edu/hostels/hostel/living
+    published: "2026-11-12"
+    status: current
+    topics: [hostel]
+
+  - id: disciplinary-page
+    title: Disciplinary rules (official student page)
+    kind: html
+    path: html/disciplinary.html
+    url: https://www.thapar.edu/students/pages/disciplinary
+    published: "2026-01-01"
+    status: current
+    topics: [discipline]

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Citebook</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Citebook</h1>
+      <p>Citation-first answers from public Thapar documents. Not an official Institute service.</p>
+    </div>
+    <div id="health" class="health">checking…</div>
+  </header>
+  <main>
+    <section class="chat">
+      <div id="messages" class="messages"></div>
+      <form id="ask-form">
+        <textarea id="question" maxlength="800" rows="3" placeholder="Ask about attendance, exams, hostel rules, refunds…"></textarea>
+        <button type="submit">Ask</button>
+      </form>
+    </section>
+    <aside>
+      <h2>Sources</h2>
+      <p class="hint">Every answer should point to a document, section, and page.</p>
+      <div id="sources"></div>
+    </aside>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
