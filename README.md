@@ -41,7 +41,7 @@ Optional: `docker compose --profile observability up` adds Prometheus on `:9090`
 Needs Docker and Docker Compose. No paid API key.
 
 ```bash
-git clone https://origin.cursor.com/git/harshpreet-singh/thapar-citebook.git
+git clone https://github.com/harshpreeetsingh/thapar-citebook.git
 cd thapar-citebook
 docker compose up --build
 ```
